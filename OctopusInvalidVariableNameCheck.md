@@ -1,5 +1,7 @@
 `OctoLintInvalidVariableNames` returns a warning if any project variables are named incorrectly, according to a specified regular expression.
 
+**Severity:** Warning (15). The check reports Error (20) if the supplied regular expression is not valid.
+
 # Recommendation
 
 Without established naming conventions, variable name collisions are possible. A common example is when a project and a variable set have the same variable name scoped to the same environment. When a name collision occurs, Octopus Deploy will do its best to pick the ["right one" using an algorithm](https://octopus.com/docs/projects/variables/getting-started/#scope-specificity). But sometimes, the variables are scoped equally. If this occurs, Octopus will choose project-defined variables ahead of library-defined ones.

@@ -1,5 +1,7 @@
 `OctoLintPotentialSecrets` reports values that look like secrets, such as API keys, access tokens and passwords, stored in plain text in variables or printed in deployment logs.
 
+**Severity:** Critical (100).
+
 # Recommendation
 
 Secrets should be stored in [sensitive variables](https://octopus.com/docs/projects/variables/sensitive-variables). Octopus encrypts sensitive variable values, never returns them through the API or the web portal, and masks them in deployment logs. A secret stored in a regular variable can be read by anyone who can view the variable or the deployment.

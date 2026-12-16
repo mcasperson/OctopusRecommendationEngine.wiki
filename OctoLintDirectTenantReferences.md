@@ -1,5 +1,7 @@
 `OctoLintDirectTenantReferences` returns a warning if common groups of tenants are directly referenced across accounts, certificates, and targets.
 
+**Severity:** Warning (15).
+
 # Recommendation
 
 Tenants can often be grouped based on shared properties like regions, release rings, performance tiers etc. These grouping are best expressed as tenant tags. 

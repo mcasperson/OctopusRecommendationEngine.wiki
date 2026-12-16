@@ -1,5 +1,7 @@
 `OctoLintUnusedProjects` lists projects that have not performed a deployment in the last 30 days.
 
+**Severity:** Warning (15).
+
 # Recommendation
 
 Projects are measured for licensing purposes. Unused projects may be disabled to prevent them from contributing to licensing costs.

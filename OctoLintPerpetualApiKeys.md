@@ -1,5 +1,7 @@
 `OctoLintPerpetualApiKeys` warns of perpetual API keys.
 
+**Severity:** Error (20).
+
 # Recommendation
 
 API keys can either have an expiration date, or never expire. Keys that never expire may pose a security risk as they grant anyone with the key perpetual access to the Octopus instance.

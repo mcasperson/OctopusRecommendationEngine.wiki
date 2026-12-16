@@ -1,5 +1,7 @@
 `OctoLintStaticCloudCredentials` reports cloud accounts that store a long-lived credential when an [OpenID Connect](https://octopus.com/docs/infrastructure/accounts/openid-connect) (OIDC) account could be used instead.
 
+**Severity:** Error (20).
+
 # Recommendation
 
 OIDC accounts store no secret. Octopus issues a short-lived token for each deployment, which the cloud provider exchanges for temporary credentials. There is nothing stored in Octopus to leak, and nothing to rotate.

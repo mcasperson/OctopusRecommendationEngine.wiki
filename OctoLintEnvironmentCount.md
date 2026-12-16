@@ -1,5 +1,7 @@
 `OctoLintEnvironmentCount` returns a warning if there are more than 10 environments in a space.
 
+**Severity:** Warning (15).
+
 # Recommendation
 
 At a high level, environments are used to model business processes and group distinct copies of infrastructure. 

@@ -1,5 +1,7 @@
 `OctoLintWebPortalSecurity` reports web portal settings that weaken the browser protections Octopus sends in its [HTTP security headers](https://octopus.com/docs/security/http-security-headers).
 
+**Severity:** High (50).
+
 # Recommendation
 
 Octopus sends response headers that tell browsers how to protect users of the web portal. The check reports these settings:

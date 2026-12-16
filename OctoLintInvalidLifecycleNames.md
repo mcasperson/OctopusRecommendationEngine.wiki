@@ -1,5 +1,7 @@
 `OctoLintInvalidLifecycleNames` returns a warning if any Lifecycle that is named incorrectly, according to a specified regular expression. 
 
+**Severity:** Warning (15). The check reports Error (20) if the supplied regular expression is not valid.
+
 # Recommendation
 
 Establish an easy-to-understand naming convention for Lifecycles. For example, name the lifecyle to match the phases and/or environments. e.g., `Dev -> Test -> Prod`.

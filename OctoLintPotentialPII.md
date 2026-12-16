@@ -1,5 +1,7 @@
 `OctoLintPotentialPII` reports personally identifiable information (PII), such as email addresses, phone numbers, credit card numbers and national identity numbers, stored in plain text in variables or printed in deployment logs.
 
+**Severity:** Severe (80).
+
 # Recommendation
 
 PII stored in a regular variable, or printed in a deployment log, can be read by anyone who can view the variable or the deployment. Deployment configuration and logs rarely need personal information, and keeping it there can conflict with privacy regulations.

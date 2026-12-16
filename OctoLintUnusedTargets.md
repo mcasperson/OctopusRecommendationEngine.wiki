@@ -1,5 +1,7 @@
 `OctoLintUnusedTargets` returns a warning if targets were not used in a deployment in the last 30 days.
 
+**Severity:** Warning (15).
+
 # Recommendation
 
 Targets are used to represent where deployments are performed. Targets count towards license limits, and often have health check tasks scheduled at regular intervals.

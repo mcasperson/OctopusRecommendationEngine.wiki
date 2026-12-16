@@ -1,5 +1,7 @@
 `OctoLintDebugVariablesEnabled` reports projects and library variable sets that turn on debug variable logging with the `OctopusPrintVariables` or `OctopusPrintEvaluatedVariables` variables.
 
+**Severity:** Info (10). Info results are only shown when `octolint` is run with `-minSeverity 10` or lower. See [[Home]] for the severity levels.
+
 # Recommendation
 
 When `OctopusPrintVariables` or `OctopusPrintEvaluatedVariables` is set to `True`, every deployment or runbook run writes all of its variables, before or after evaluation, into the task log. The log then shows values that were never meant to be printed, such as connection strings stored as regular variables, to anyone who can view the deployment.

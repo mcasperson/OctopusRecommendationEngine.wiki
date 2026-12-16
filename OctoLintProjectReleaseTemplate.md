@@ -1,5 +1,7 @@
 `OctoLintProjectReleaseTemplate` returns a warning if any project has a [release versioning](https://octopus.com/docs/releases/release-versioning) template set incorrectly, according to a specified regular expression. 
 
+**Severity:** Warning (15). The check reports Error (20) if the supplied regular expression is not valid.
+
 # Recommendation
 
 We recommend using [SemVer](https://octopus.com/docs/packaging-applications/create-packages/versioning#semver) as the versioning scheme for releases in Octopus.

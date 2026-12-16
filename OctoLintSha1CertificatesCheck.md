@@ -1,5 +1,7 @@
 `OctoLintSha1CertificatesCheck` returns a warning if any deployment targets, workers or the Octopus Server itself is using a certificate with an older, **SHA-1** certificate which is now considered to be insecure.
 
+**Severity:** Error (20).
+
 # Recommendation
 
 Change the certificates used by deployment targets, workers, or the Octopus Server itself to use a **SHA-256** certificate algorithm.

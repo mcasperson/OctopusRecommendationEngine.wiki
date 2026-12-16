@@ -1,5 +1,7 @@
 `OctoLintInvalidTargetRoles` returns a warning if any deployment target tags (roles) are named incorrectly, according to a specified regular expression.
 
+**Severity:** Warning (15). The check reports Error (20) if the supplied regular expression is not valid.
+
 # Recommendation
 
 In an Octopus deployment process, you assign certain steps to run on deployment targets with specific target tags.
