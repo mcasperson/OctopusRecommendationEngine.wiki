@@ -38,6 +38,11 @@ A check that finds no problems reports a severity of 0. A check that can't run b
 * [[OctoLintTentacleLocalAdmin]]
 * [[OctoLintEveryoneTeamRoles]]
 * [[OctoLintOutdatedTentacles]]
+* [[OctoLintUnrestrictedGitCredentials]]
+* [[OctoLintGitHubApiKeys]]
+* [[OctoLintUnscopedAccounts]]
+* [[OctoLintUnusedAccounts]]
+* [[OctoLintUnscopedCertificates]]
 
 ## Organization Checks
 
@@ -55,6 +60,8 @@ A check that finds no problems reports a severity of 0. A check that can't run b
 * [[OctoLintUnhealthyTargets]]
 * [[OctoLintUnusedProjects]]
 * [[OctoLintUnusedTenants]]
+* [[OctoLintOutdatedStepTemplateUsage]]
+* [[OctoLintUnusedLibraryVariableSets]]
 
 ## Performance Checks
 
