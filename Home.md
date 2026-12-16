@@ -34,6 +34,7 @@ A check that finds no problems reports a severity of 0. A check that can't run b
 * [[OctoLintDebugVariablesEnabled]]
 * [[OctoLintPotentialSecrets]]
 * [[OctoLintPotentialPII]]
+* [[OctoLintUnusedUsers]]
 
 ## Organization Checks
 
