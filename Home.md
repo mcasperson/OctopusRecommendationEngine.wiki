@@ -65,6 +65,7 @@ A check that finds no problems reports a severity of 0. A check that can't run b
 * [[OctoLintAiAgentAdministrators]]
 * [[OctoLintUnmaskedSecretOutputVariables]]
 * [[OctoLintScriptRegex]]
+* [[OctoLintRepeatedFailedLogins]]
 
 ## Organization Checks
 
