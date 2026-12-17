@@ -43,6 +43,17 @@ A check that finds no problems reports a severity of 0. A check that can't run b
 * [[OctoLintUnscopedAccounts]]
 * [[OctoLintUnusedAccounts]]
 * [[OctoLintUnscopedCertificates]]
+* [[OctoLintTooManyAdministrators]]
+* [[OctoLintSecretsInScripts]]
+* [[OctoLintStaticFeedCredentials]]
+* [[OctoLintUnrotatedFeedCredentials]]
+* [[OctoLintUnscopedSensitiveVariables]]
+* [[OctoLintDeprecatedSshAlgorithms]]
+* [[OctoLintAuthProviderIgnoresTlsErrors]]
+* [[OctoLintOAuthRedirectAllowlistDisabled]]
+* [[OctoLintSha1TentacleCertificatesAllowed]]
+* [[OctoLintBroadOidcIdentities]]
+* [[OctoLintBuiltInWorkerEnabled]]
 
 ## Organization Checks
 
