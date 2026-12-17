@@ -4,7 +4,7 @@ Here you will find documentation on the checks performed by octolint, as well as
 
 ## Severity
 
-Each check reports a severity when it finds a problem. Results are included in the report when their severity is at least the `-minSeverity` option, which defaults to 15 (Warning).
+Each check reports a severity when it finds a problem. Results are included in the report when their severity is at least the `-minSeverity` option, which defaults to 20 (Error).
 
 | Severity | Level |
 |---|---|
@@ -15,7 +15,7 @@ Each check reports a severity when it finds a problem. Results are included in t
 | Warning | 15 |
 | Info | 10 |
 
-Info results are hidden by default. Run `octolint` with `-minSeverity 10` to include them.
+Warning and Info results are hidden by default. Run `octolint` with `-minSeverity 15` to include warnings, or `-minSeverity 10` to include warnings and info. When nothing is reported at the minimum severity, `octolint` says how many checks reported warnings, and how to include them. In JSON output, this is the `message` field.
 
 A check that finds no problems reports a severity of 0. A check that can't run because the API key doesn't have permission reports 5, and a check that fails to run reports Error (20).
 
@@ -54,6 +54,12 @@ A check that finds no problems reports a severity of 0. A check that can't run b
 * [[OctoLintSha1TentacleCertificatesAllowed]]
 * [[OctoLintBroadOidcIdentities]]
 * [[OctoLintBuiltInWorkerEnabled]]
+* [[OctoLintInsecureGitRepositories]]
+* [[OctoLintOidcServiceAccountApiKeys]]
+* [[OctoLintUnrestrictedDeploymentTeams]]
+* [[OctoLintOidcAccountSubjectWithoutEnvironment]]
+* [[OctoLintUnrestrictedManualInterventions]]
+* [[OctoLintMutableContainerImages]]
 
 ## Organization Checks
 
