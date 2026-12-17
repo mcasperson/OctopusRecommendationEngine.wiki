@@ -1,6 +1,6 @@
 `OctoLintTooManyAdministrators` reports when the Octopus Administrators team has more members than a configured limit.
 
-**Severity:** Warning (15).
+**Severity:** Warning (15). Warning results are only shown when `octolint` is run with `-minSeverity 15` or lower. See [[Home]] for the severity levels.
 
 # Recommendation
 

@@ -1,6 +1,6 @@
 `OctoLintTooManySteps` returns a warning if project contains a deployment process contains more than 20 steps.
 
-**Severity:** Warning (15).
+**Severity:** Warning (15). Warning results are only shown when `octolint` is run with `-minSeverity 15` or lower. See [[Home]] for the severity levels.
 
 # Recommendation
 

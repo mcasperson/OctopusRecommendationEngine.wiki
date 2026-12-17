@@ -1,6 +1,6 @@
 `OctoLintUnusedVariables` lists variables that do not appear in the deployment process or runbooks.
 
-**Severity:** Warning (15).
+**Severity:** Warning (15). Warning results are only shown when `octolint` is run with `-minSeverity 15` or lower. See [[Home]] for the severity levels.
 
 # Recommendation
 

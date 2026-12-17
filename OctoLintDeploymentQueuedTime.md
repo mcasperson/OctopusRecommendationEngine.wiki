@@ -1,6 +1,6 @@
 `OctoLintDeploymentQueuedTime` returns a warning if more than 10 tasks were queued for more than a minute.
 
-**Severity:** Warning (15), when 10 or more deployments were queued for longer than a minute. Fewer than that are listed without a warning.
+**Severity:** Warning (15), when 10 or more deployments were queued for longer than a minute. Fewer than that are listed without a warning. Warning results are only shown when `octolint` is run with `-minSeverity 15` or lower. See [[Home]] for the severity levels.
 
 # Recommendation
 

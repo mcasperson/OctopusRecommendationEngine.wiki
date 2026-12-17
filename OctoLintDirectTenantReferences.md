@@ -1,6 +1,6 @@
 `OctoLintDirectTenantReferences` returns a warning if common groups of tenants are directly referenced across accounts, certificates, and targets.
 
-**Severity:** Warning (15).
+**Severity:** Warning (15). Warning results are only shown when `octolint` is run with `-minSeverity 15` or lower. See [[Home]] for the severity levels.
 
 # Recommendation
 

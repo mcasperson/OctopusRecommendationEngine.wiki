@@ -1,6 +1,6 @@
 `OctoLintOidcAccountSubjectWithoutEnvironment` reports [OIDC accounts](https://octopus.com/docs/infrastructure/accounts/openid-connect) whose deployment token subject doesn't include the environment.
 
-**Severity:** Warning (15).
+**Severity:** Warning (15). Warning results are only shown when `octolint` is run with `-minSeverity 15` or lower. See [[Home]] for the severity levels.
 
 # Recommendation
 

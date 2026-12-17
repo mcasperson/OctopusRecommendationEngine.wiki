@@ -1,6 +1,6 @@
 `OctoLintBuiltInWorkerEnabled` reports when the [built-in worker](https://octopus.com/docs/infrastructure/workers/built-in-worker) is enabled.
 
-**Severity:** High (50) when steps in the space run on the built-in worker, otherwise Warning (15).
+**Severity:** High (50) when steps in the space run on the built-in worker, otherwise Warning (15). Warning results are only shown when `octolint` is run with `-minSeverity 15` or lower. See [[Home]] for the severity levels.
 
 # Recommendation
 

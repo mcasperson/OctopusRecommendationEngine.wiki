@@ -1,6 +1,6 @@
 `OctoLintInvalidLifecycleNames` returns a warning if any Lifecycle that is named incorrectly, according to a specified regular expression. 
 
-**Severity:** Warning (15). The check reports Error (20) if the supplied regular expression is not valid.
+**Severity:** Warning (15). The check reports Error (20) if the supplied regular expression is not valid. Warning results are only shown when `octolint` is run with `-minSeverity 15` or lower. See [[Home]] for the severity levels.
 
 # Recommendation
 

@@ -1,6 +1,6 @@
 `OctoLintEmptyProject` warns about any projects with no runbooks and no deployment steps.
 
-**Severity:** Warning (15).
+**Severity:** Warning (15). Warning results are only shown when `octolint` is run with `-minSeverity 15` or lower. See [[Home]] for the severity levels.
 
 # Recommendation
 

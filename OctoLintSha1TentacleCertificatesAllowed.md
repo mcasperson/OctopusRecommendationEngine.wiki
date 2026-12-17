@@ -1,6 +1,6 @@
 `OctoLintSha1TentacleCertificatesAllowed` reports when the Octopus Server accepts Tentacles that identify themselves with SHA-1 certificates.
 
-**Severity:** Warning (15).
+**Severity:** Warning (15). Warning results are only shown when `octolint` is run with `-minSeverity 15` or lower. See [[Home]] for the severity levels.
 
 # Recommendation
 

@@ -1,6 +1,6 @@
 `OctoLintMutableContainerImages` reports steps that run in an [execution container](https://octopus.com/docs/projects/steps/execution-containers-for-workers) whose image has no tag, or the `latest` tag.
 
-**Severity:** Warning (15).
+**Severity:** Warning (15). Warning results are only shown when `octolint` is run with `-minSeverity 15` or lower. See [[Home]] for the severity levels.
 
 # Recommendation
 

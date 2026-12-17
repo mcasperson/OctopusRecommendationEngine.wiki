@@ -1,6 +1,6 @@
 `OctoLintDeprecatedSshAlgorithms` reports deprecated SSH algorithms that the Octopus Server still allows when connecting to [SSH targets](https://octopus.com/docs/infrastructure/deployment-targets/linux/ssh-target).
 
-**Severity:** Warning (15).
+**Severity:** Warning (15). Warning results are only shown when `octolint` is run with `-minSeverity 15` or lower. See [[Home]] for the severity levels.
 
 # Recommendation
 
